@@ -14,8 +14,7 @@
 
 | SL | Name              | GitHub Username   | Student ID |
 
-| 1 | Sahida Akter Konika | [@konika1249]    | 41240202385 |
-| 2 | Aishy126           | [@Aishy126]        | 41240202384 |
+| 1 | Sahida Akter Konika | [@konika1249]    | 41240202385 || 2 | Aishy126           | [@Aishy126]        | 41240202384 |
 
 **GitHub Repository:** https://github.com/konika1249/SCMS
 
